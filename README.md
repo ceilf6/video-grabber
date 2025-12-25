@@ -9,5 +9,5 @@ killall caffeinate
 
 过程中可以检查进度
 ```
-ls -lh /Users/a86198/Desktop/getVideoScript/output/
+ls -lh /Users/a86198/Desktop/video-grabber/output/
 ```
