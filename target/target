@@ -1,6 +1,6 @@
 { vue从入门到寿司: { hasGrabbed: true, URL: https://encrypt-k-vod.xet.tech/529d8d60vodtransbj1252524126/d700c53d1397757899218836704/drm/v.f421220.m3u8?sign=f9622d80efaafe2da3793ff311d07d2a&t=694cc19d&us=BSJqPvMwrP }}
 { 1_事件循环: { hasGrabbed: true, URL: https://encrypt-k-vod.xet.tech/529d8d60vodtransbj1252524126/d0234f991397757899218552840/drm/v.f421220.m3u8?sign=323303bc06948773b7905762cc251d8a&t=694ccb88&us=gBUOcczZwI }}
-{ 2_浏览器渲染原理: { hasGrabbed: false, URL: https://v-vod-k.xiaoeknow.com/a8307e36f7a64aeeae086cc157bb356b/appdy3bnnsj9558/video/b_u_cjs351mps1bshnjvntq0/mj0ry05l0hvu/drm/main.m3u8?sign=99e704230f0654f367d473d53edfa20e&t=694cccd9&us=MLYnUVffZM }}
-{ 3_滚动效果: { hasGrabbed: false, URL: https://encrypt-k-vod.xet.tech/529d8d60vodtransbj1252524126/d278f3e01397757899218653467/drm/v.f421220.m3u8?sign=ca7376c2d635f79da8a035cc8280a8f0&t=694ccd0d&us=QeYGFUZSHf }}
-{ 4_购物车效果: { hasGrabbed: false, URL: https://encrypt-k-vod.xet.tech/529d8d60vodtransbj1252524126/c48db4741397757899218066205/drm/v.f421220.m3u8?sign=a038ba39f0a7304290cd745c4f6acdf3&t=694ccd32&us=DbUHFQLitx }}
-{ 5_属性描述符: { hasGrabbed: false, URL: https://encrypt-k-vod.xet.tech/529d8d60vodtransbj1252524126/23c4b9801397757899219806781/drm/v.f421220.m3u8?sign=894ee0afdb3fab34f51791388868e90f&t=694ccd62&us=coTlEegIVt }}
+{ 2_浏览器渲染原理: { hasGrabbed: true, URL: https://v-vod-k.xiaoeknow.com/a8307e36f7a64aeeae086cc157bb356b/appdy3bnnsj9558/video/b_u_cjs351mps1bshnjvntq0/mj0ry05l0hvu/drm/main.m3u8?sign=99e704230f0654f367d473d53edfa20e&t=694cccd9&us=MLYnUVffZM }}
+{ 3_滚动效果: { hasGrabbed: true, URL: https://encrypt-k-vod.xet.tech/529d8d60vodtransbj1252524126/d278f3e01397757899218653467/drm/v.f421220.m3u8?sign=ca7376c2d635f79da8a035cc8280a8f0&t=694ccd0d&us=QeYGFUZSHf }}
+{ 4_购物车效果: { hasGrabbed: true, URL: https://encrypt-k-vod.xet.tech/529d8d60vodtransbj1252524126/c48db4741397757899218066205/drm/v.f421220.m3u8?sign=a038ba39f0a7304290cd745c4f6acdf3&t=694ccd32&us=DbUHFQLitx }}
+{ 5_属性描述符: { hasGrabbed: true, URL: https://encrypt-k-vod.xet.tech/529d8d60vodtransbj1252524126/23c4b9801397757899219806781/drm/v.f421220.m3u8?sign=894ee0afdb3fab34f51791388868e90f&t=694ccd62&us=coTlEegIVt }}
